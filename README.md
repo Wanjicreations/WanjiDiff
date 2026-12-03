@@ -32,7 +32,7 @@ Everything runs on your own PC. The match data comes with the download, so there
 2. Unzip it wherever you like. Just keep the `data` folder next to the app.
 3. Run **WanjiDiff.exe**. Windows will probably warn you because the app isn't signed. Click **More info**, then **Run anyway**.
 
-When there's an update, a banner shows up in the app with a download link.
+When there's an update, a banner shows up in the app. Click **Update now** and it downloads the new version, restarts and keeps your settings. If you're on 1.0 or 1.1, grab the latest zip from Releases once; from then on updates install themselves.
 
 ---
 
