@@ -10,29 +10,29 @@ WanjiDiff tells you what to pick, which runes to take, how to level your skills 
 
 <img src="assets/section-edge.png" alt="The edge" width="100%">
 
-Pick a champion and a role and you get the whole plan on one page. Your skill order for all 18 levels, your runes, your starting items, your core build, your boots and what to buy after that. There's a counters tab that shows who you beat and who you'd rather dodge, and duo stats if you play bot lane. The Champions page shows who's actually strong this patch in Emerald and above. If a champion has more than one good way to build it, build path cards at the top let you switch between them, like Fleet Footwork and Stormrazor or Dark Harvest and Hubris on Jhin, and the whole page follows the path you pick.
+Pick a champion and a role and you get the whole plan on one page. Your skill order for all 18 levels, your runes, your starting items, your core build, your boots and what to buy after that. There's a counters tab that shows who you beat and who you'd rather dodge, and duo stats if you play bot lane. The Champions page shows who's actually strong this patch in Emerald and above. If a champion has more than one good way to build it, build path cards at the top let you switch between them, like Fleet Footwork into Stormrazor, Hubris or Youmuu's on Jhin, and the whole page follows the path you pick.
 
-Live Draft is probably the best part. Keep the app open during champ select and it reads your client and suggests picks and bans for your team as the draft plays out. Picks are for your lane, only champions you own, ranked by how much they raise your team's chance to win against what the enemy has locked in. You can narrow it to your own champion pool or let it show off-role stuff like bot lane mages. When you lock in, it can drop the recommended runes, item set and summoner spells straight into your client so you don't have to set anything up (you can turn that off). It never picks or bans for you.
+Live Draft is probably the best part. Keep the app open during champ select and it reads your client and suggests picks and bans for your team as the draft plays out. Picks are for your lane, only champions you own, ranked by how much they should raise your team's chance to win: how they do against what the enemy has locked in, how they fit with your team, and how strong they are in that lane on their own. You can narrow it to your own champion pool or let it show off-role stuff like bot lane mages. When you lock in, it can drop the recommended runes, item set and summoner spells straight into your client so you don't have to set anything up (you can turn that off). It never picks or bans for you.
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="The Builds page for Ahri mid, showing skill order, runes and items with their win impact" width="100%">
+  <img src="assets/screenshot.png" alt="The Builds page for Ahri mid, showing build paths, skill order, runes and items with their win impact" width="100%">
 </p>
 
 <img src="assets/section-gap.png" alt="How the gap is made" width="100%">
 
 Most build sites sort everything by win rate, and win rate on its own is kind of misleading. When you're already ahead you buy more items and take more objectives, so a lot of things end up with great win rates just because winning players buy them.
 
-WanjiDiff uses win probability added (WPA) instead. If you've used Coachless, it's the same idea. A model went through more than 180,000 Emerald+ ranked games minute by minute and learned how gold, levels, kills, towers and dragons turn into a team's chance of winning. Then every item, rune and skill order gets scored on how much it actually moved that chance. So an item gets credit for what it did, not for who bought it.
+WanjiDiff uses win probability added (WPA) instead. If you've used Coachless, it's the same idea. A model went through nearly 280,000 Emerald+ ranked games minute by minute and learned how gold, levels, kills, towers and dragons turn into a team's chance of winning. Then every item, rune and skill order gets scored on how much it actually moved that chance. So an item gets credit for what it did, not for who bought it.
 
 Everything runs on your own PC. The match data comes with the download, so there's no account, no sign-in and no API key. When a new patch drops and there's fresh data, the app lets you know.
 
 <img src="assets/section-get.png" alt="Get WanjiDiff" width="100%">
 
-1. Grab **WanjiDiff.zip** from **[Releases](../../releases/latest)**. It's about 2 GB because all the match data is in there.
+1. Grab **WanjiDiff.zip** from **[Releases](../../releases/latest)**. It's 614 MB because all the match data is in there.
 2. Unzip it wherever you like. Just keep the `data` folder next to the app.
 3. Run **WanjiDiff.exe**. Windows will probably warn you because the app isn't signed. Click **More info**, then **Run anyway**.
 
-When there's an update, a banner shows up in the app. Click **Update now** and it downloads the new version, restarts and keeps your settings. If you're on 1.0 or 1.1, grab the latest zip from Releases once; from then on updates install themselves.
+When there's an update, a banner shows up in the app. Click **Update now** and it downloads just what changed, restarts and keeps your settings. If you're on 1.0 or 1.1, grab the latest zip from Releases once; from then on updates install themselves.
 
 ---
 
