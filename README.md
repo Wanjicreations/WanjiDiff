@@ -14,6 +14,10 @@ Pick a champion and a role and you get the whole plan on one page. Your skill or
 
 Live Draft is probably the best part. Keep the app open during champ select and it reads your client and suggests picks and bans for your team as the draft plays out. Picks are for your lane, only champions you own, ranked by how much they should raise your team's chance to win: how they do against what the enemy has locked in, how they fit with your team, and how strong they are in that lane on their own. You can narrow it to your own champion pool or let it show off-role stuff like bot lane mages. When you lock in, it can drop the recommended runes, item set and summoner spells straight into your client so you don't have to set anything up (you can turn that off). It never picks or bans for you.
 
+The build also changes with the game. Once all five enemies are picked and they're mostly magic damage, your 3rd item becomes a magic resist one, as long as you're jungle, mid or bot and your champion is one that actually builds them. Under the build there's a short list called "If the game goes like this", for things like an AD enemy getting fed. I tested a lot of the usual advice on games the app hadn't seen, and only what clearly won more made the list. Anti-heal did worse than just buying your usual item, so the app doesn't suggest it.
+
+You can have that list follow your game live too. Turn on **Item advice during games** under **Menu → Draft** and it reads your scoreboard and tells you when one of those rules kicks in. It's off by default, and it draws nothing over your game, so keep WanjiDiff on a second screen or alt-tab to it.
+
 <p align="center">
   <img src="assets/screenshot.png" alt="The Builds page for Ahri mid, showing build paths, skill order, runes and items with their win impact" width="100%">
 </p>
